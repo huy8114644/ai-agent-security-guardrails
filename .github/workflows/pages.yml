@@ -32,7 +32,7 @@ jobs:
         run: PYTHONPATH=. python3 portal/build_portal.py --out dist-portal
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
