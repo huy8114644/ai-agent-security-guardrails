@@ -193,7 +193,7 @@ def render_html(eval_metrics: dict[str, Any], generated_at: str) -> str:
       <p class="sub">Live CI, OpenSSF Scorecard, SARIF Code Scanning, Keyless Cosign OIDC Attestations, and OWASP LLM/Agentic Adversarial Eval evidence across <strong>Huy Nguyen</strong>'s engineering portfolio.</p>
     </div>
     <div class="meta">
-      <div>Built nightly by GitHub Actions (zero repo commit spam)</div>
+      <div>Updated daily via GitHub Actions</div>
       <div>Snapshot UTC: <code>{html.escape(generated_at)}</code></div>
     </div>
   </header>
